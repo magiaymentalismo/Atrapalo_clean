@@ -38,19 +38,11 @@ VER LOS 11 →
 Estrenos y todas las novedades de nuestra cartelera.
 
 DRAMA
-HOY · 21:00
+HOY · 19:30
 EL GÉ
 Avelino Piedad
 ★ 4,6
 desde 23 €
-VER FECHAS
-→
-INFANTIL
-MAÑANA · 16:30
-CAPERUCITA MOZART
-Andrea Carpintero, Pedro Lluch, Paula Girona
-ESTRENO
-desde 12 €
 VER FECHAS
 →
 MICROTEATRO
@@ -81,6 +73,14 @@ SHOWS IN ENGLISH
 MIÉ 9 · 19:00
 MADRID IS MAGIC
 Carlos Devanti
+ESTRENO
+desde 12 €
+VER FECHAS
+→
+INFANTIL
+SÁB 12 · 12:30
+CAPERUCITA MOZART
+Andrea Carpintero, Pedro Lluch, Paula Girona
 ESTRENO
 desde 12 €
 VER FECHAS
@@ -129,15 +129,7 @@ VER LOS 14 →
 Magia, mentalismo e hipnosis que te dejan sin palabras.
 
 MENTALISMO
-HOY · 20:00
-MENTIROSO MAGIA MENTAL
-Carlos Devanti
-★ 4,9
-desde 14 €
-VER FECHAS
-→
-MENTALISMO
-MAÑANA · 18:30
+HOY · 18:30
 ATRÉVETE. MAGIA MENTAL
 Vicente Lucca
 ★ 4,8
@@ -145,7 +137,7 @@ desde 12 €
 VER FECHAS
 →
 MAGIA
-MAÑANA · 20:00
+HOY · 20:00
 -10%
 POWER: MAGIA Y MENTALISMO
 Mago Ponce
@@ -154,7 +146,7 @@ desde 10 €
 VER FECHAS
 →
 MENTALISMO
-MAÑANA · 21:30
+HOY · 21:30
 -10%
 DESTINOS
 Adrian Gonzalo
@@ -205,6 +197,14 @@ Carlos Devanti
 desde 12 €
 VER FECHAS
 →
+MENTALISMO
+SÁB 5 · 23:00
+MENTIROSO MAGIA MENTAL
+Carlos Devanti
+★ 4,9
+desde 14 €
+VER FECHAS
+→
 SHOWS IN ENGLISH
 MIÉ 9 · 19:00
 MADRID IS MAGIC
@@ -251,7 +251,7 @@ VER LOS 12 →
 Magia infantil a partir de 3 años y espectáculos para bebés.
 
 BEBÉS
-MAÑANA · 11:30
+HOY · 11:30
 FANTASÍA
 Belén Martínez
 ★ 4,7
@@ -259,7 +259,7 @@ desde 7 €
 VER FECHAS
 →
 INFANTIL
-MAÑANA · 12:00
+HOY · 12:00
 LUCES, CÁMARA Y MAGIA
 Carlos Devanti
 ★ 4,9
@@ -267,7 +267,7 @@ desde 10 €
 VER FECHAS
 →
 INFANTIL
-MAÑANA · 12:30
+HOY · 12:30
 ALGUIEN DIJO ¿SUPERPODERES?
 Mago Ponce
 ★ 4,9
@@ -275,15 +275,7 @@ desde 10 €
 VER FECHAS
 →
 INFANTIL
-MAÑANA · 16:30
-CAPERUCITA MOZART
-Andrea Carpintero, Pedro Lluch, Paula Girona
-ESTRENO
-desde 12 €
-VER FECHAS
-→
-INFANTIL
-MAÑANA · 17:00
+HOY · 17:00
 -20%
 PIEDRA, PAPEL O TIJERA
 Nicolás Vicente “Mago Nicols”
@@ -347,29 +339,21 @@ Joaco Showman
 desde 10 €
 VER FECHAS
 →
+INFANTIL
+SÁB 12 · 12:30
+CAPERUCITA MOZART
+Andrea Carpintero, Pedro Lluch, Paula Girona
+ESTRENO
+desde 12 €
+VER FECHAS
+→
 PARA REIRTE
 VER LOS 22 →
 
 Las mejores propuestas de humor.
 
 HUMOR
-HOY · 19:30
-AFTER KIKI
-Casaris Paz, Jorge Alvariñas
-★ 4,8
-desde 14 €
-VER FECHAS
-→
-HUMOR
-HOY · 22:30
-TÍA, NADIE ES PERFECTA
-Almudena Alcocer, Maria Francés, Julia Olcina, Yaiza de la Torre y Alejandra Lozano
-ESTRENO
-desde 12 €
-VER FECHAS
-→
-HUMOR
-MAÑANA · 18:00
+HOY · 18:00
 HORMONADA 2.0
 Sara Cardona
 ★ 4,8
@@ -377,7 +361,7 @@ desde 12 €
 VER FECHAS
 →
 HUMOR
-MAÑANA · 21:00
+HOY · 21:00
 -15%
 AQUÍ SE HABLA PAJA
 Stand up comedy
@@ -424,6 +408,14 @@ QUESOS VS VINOS
 Alberto Javier Santos
 ESTRENO
 desde 35 €
+VER FECHAS
+→
+HUMOR
+SÁB 5 · 19:30
+AFTER KIKI
+Casaris Paz, Jorge Alvariñas
+★ 4,8
+desde 14 €
 VER FECHAS
 →
 HUMOR
@@ -524,25 +516,32 @@ Soraya Santos, Sandra Mell, Fran Expósito, Javier Valverde, Chema Higuera.
 desde 10 €
 VER FECHAS
 →
+HUMOR
+TÍA, NADIE ES PERFECTA
+Almudena Alcocer, Maria Francés, Julia Olcina, Yaiza de la Torre y Alejandra Lozano
+ESTRENO
+desde 10 €
+VER FECHAS
+→
 PARA DESCUBRIR
 VER LOS 8 →
 
 Impro, danza, drama, cortos y otras propuestas para descubrir algo diferente.
 
-DRAMA
-HOY · 21:00
-EL GÉ
-Avelino Piedad
-★ 4,6
-desde 23 €
-VER FECHAS
-→
 IMPRO
-MAÑANA · 14:00
+HOY · 14:00
 LA COCINA DE IMPROCAFÉ
 Alumnos y alumnas de la compañía de Improcafé
 ★ 4,8
 desde 5 €
+VER FECHAS
+→
+DRAMA
+HOY · 19:30
+EL GÉ
+Avelino Piedad
+★ 4,6
+desde 23 €
 VER FECHAS
 →
 DANZA
