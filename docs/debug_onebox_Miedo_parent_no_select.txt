@@ -38,7 +38,7 @@ VER LOS 11 →
 Estrenos y todas las novedades de nuestra cartelera.
 
 MICROTEATRO
-MAÑANA · 21:00
+HOY · 21:00
 CABÁRCENO
 Irene Muro y Óscar Fervaz
 ESTRENO
@@ -128,7 +128,7 @@ VER LOS 14 →
 Magia, mentalismo e hipnosis que te dejan sin palabras.
 
 MAGIA
-MIÉ 2 · 19:00
+MAÑANA · 19:00
 MAGIA EN TU CARA
 Carlos Devanti
 ★ 4,9
@@ -136,7 +136,7 @@ desde 10 €
 VER FECHAS
 →
 MENTALISMO
-MIÉ 2 · 20:30
+MAÑANA · 20:30
 -20%
 GOLDEN TICKET. TIENE QUE SER MAGIA
 Chap Magic
@@ -350,7 +350,7 @@ VER LOS 22 →
 Las mejores propuestas de humor.
 
 HUMOR
-MIÉ 2 · 19:30
+MAÑANA · 19:30
 CHECKPOINT CHARLIE
 Alba Quiñones y José Urzáiz
 ESTRENO
@@ -524,7 +524,7 @@ VER LOS 8 →
 Impro, danza, drama, cortos y otras propuestas para descubrir algo diferente.
 
 CINE
-MAÑANA · 19:45
+HOY · 19:45
 CORTOS CON Ñ
 Festival de cortometrajes
 ★ 4,3
@@ -532,7 +532,7 @@ desde 6 €
 VER FECHAS
 →
 DANZA
-MIÉ 2 · 21:00
+MAÑANA · 21:00
 MICRODANZAS 4.0
 Claudia León, Dahiana Betancourt, Sofia Barbieri, Mathi Lachama, Semilla, Bo, Celia Cabezas, Maite Felipe y Martín Barriuso
 ★ 4,8
@@ -591,7 +591,7 @@ ALGO BREVE
 Microteatro, a un palmo de ti.
 
 MICROTEATRO
-MAÑANA · 21:00
+HOY · 21:00
 CABÁRCENO
 Irene Muro y Óscar Fervaz
 ESTRENO
