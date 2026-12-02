@@ -37,14 +37,6 @@ VER LOS 11 →
 
 Estrenos y todas las novedades de nuestra cartelera.
 
-MICROTEATRO
-HOY · 21:00
-CABÁRCENO
-Irene Muro y Óscar Fervaz
-ESTRENO
-desde 10 €
-VER FECHAS
-→
 CATAS Y EXPERIENCIAS
 SÁB 5 · 13:30
 QUESOS VS VINOS
@@ -101,6 +93,14 @@ ESTRENO
 desde 12 €
 VER FECHAS
 →
+MICROTEATRO
+MAR 15 · 21:00
+CABÁRCENO
+Irene Muro y Óscar Fervaz
+ESTRENO
+desde 10 €
+VER FECHAS
+→
 DRAMA
 EL GÉ
 Avelino Piedad
@@ -128,7 +128,7 @@ VER LOS 14 →
 Magia, mentalismo e hipnosis que te dejan sin palabras.
 
 MAGIA
-MAÑANA · 19:00
+HOY · 19:00
 MAGIA EN TU CARA
 Carlos Devanti
 ★ 4,9
@@ -136,7 +136,7 @@ desde 10 €
 VER FECHAS
 →
 MENTALISMO
-MAÑANA · 20:30
+HOY · 20:30
 -20%
 GOLDEN TICKET. TIENE QUE SER MAGIA
 Chap Magic
@@ -145,7 +145,7 @@ desde 12 €
 VER FECHAS
 →
 MENTALISMO
-JUE 3 · 20:00
+MAÑANA · 20:00
 -10%
 SAL DE MI MENTE
 Fito Crawford
@@ -154,7 +154,7 @@ desde 12 €
 VER FECHAS
 →
 MAGIA
-JUE 3 · 21:30
+MAÑANA · 21:30
 MILAGROS Y OTRAS MENTIRAS
 Mago Nicols
 ★ 5,0
@@ -350,7 +350,7 @@ VER LOS 22 →
 Las mejores propuestas de humor.
 
 HUMOR
-MAÑANA · 19:30
+HOY · 19:30
 CHECKPOINT CHARLIE
 Alba Quiñones y José Urzáiz
 ESTRENO
@@ -523,16 +523,8 @@ VER LOS 8 →
 
 Impro, danza, drama, cortos y otras propuestas para descubrir algo diferente.
 
-CINE
-HOY · 19:45
-CORTOS CON Ñ
-Festival de cortometrajes
-★ 4,3
-desde 6 €
-VER FECHAS
-→
 DANZA
-MAÑANA · 21:00
+HOY · 21:00
 MICRODANZAS 4.0
 Claudia León, Dahiana Betancourt, Sofia Barbieri, Mathi Lachama, Semilla, Bo, Celia Cabezas, Maite Felipe y Martín Barriuso
 ★ 4,8
@@ -540,7 +532,7 @@ desde 10 €
 VER FECHAS
 →
 IMPRO
-JUE 3 · 21:15
+MAÑANA · 21:15
 IMPROCAFÉ SHOW
 Teban Arroyo, Fran Cano, Noel León, Jorge López, Javi Palomino, Isa Aulló, Noneh Herrero, María Márquez, Pablo Acevedo
 ★ 4,9
@@ -561,6 +553,14 @@ LA COCINA DE IMPROCAFÉ
 Alumnos y alumnas de la compañía de Improcafé
 ★ 4,8
 desde 5 €
+VER FECHAS
+→
+CINE
+MAR 15 · 19:45
+CORTOS CON Ñ
+Festival de cortometrajes
+★ 4,3
+desde 6 €
 VER FECHAS
 →
 IMPRO
@@ -591,7 +591,7 @@ ALGO BREVE
 Microteatro, a un palmo de ti.
 
 MICROTEATRO
-HOY · 21:00
+MAR 15 · 21:00
 CABÁRCENO
 Irene Muro y Óscar Fervaz
 ESTRENO
@@ -728,7 +728,7 @@ HTML_HEAD:
 	<link rel="stylesheet" href="/css/style.css?25082029">
 	<link rel="stylesheet" href="/css/font-awesome.css">
 
-	<script type="text/javascript" async="" charset="utf-8" src="https://www.gstatic.com/recaptcha/releases/DqDoLJqJmjhqr0vRwNZ2MCHA/recaptcha__es.js" crossorigin="anonymous" integrity="sha384-i/pzQd9yXaF4YJKjgwZnirzbnHFJVcV7xWx5ZG/4PsUh39iq1QuGX0/kQYjMub19"></script><script type="text/javascript" async="" src="https://www.googletagmanager.com/gtag/js?id=G-K16Q7JZ75Q&amp;cx=c&amp;gtm=4e6bh1"></script><script type="text/javascript" async="" src="https://cdn.cookie-script.com/s/1f7f392095044d6a7d04b33d813094f7.js"></script><script async="" src="https://www.googletagmanager.com/gtm.js?id=GTM-KC33CRBV"></script><script>var pathSeccion= "/cartelera/";var root_path="/";var isLogged= 0;</script>
+	<script type="text/javascript" async="" charset="utf-8" src="https://www.gstatic.com/recaptcha/releases/DqDoLJqJmjhqr0vRwNZ2MCHA/recaptcha__es.js" crossorigin="anonymous" integrity="sha384-i/pzQd9yXaF4YJKjgwZnirzbnHFJVcV7xWx5ZG/4PsUh39iq1QuGX0/kQYjMub19"></script><script type="text/javascript" async="" src="https://www.googletagmanager.com/gtag/js?id=G-K16Q7JZ75Q&amp;cx=c&amp;gtm=4e6bi1"></script><script type="text/javascript" async="" src="https://cdn.cookie-script.com/s/1f7f392095044d6a7d04b33d813094f7.js"></script><script async="" src="https://www.googletagmanager.com/gtm.js?id=GTM-KC33CRBV"></script><script>var pathSeccion= "/cartelera/";var root_path="/";var isLogged= 0;</script>
 	<script src="/js/modernizr.js"></script>
 	<script defer="" src="/js/jquery-3.6.1.min.js"></script>
 				<script defer="" src="//ajax.googleapis.com/ajax/libs/jqueryui/1.11.2/jquery-ui.min.js"></script>
