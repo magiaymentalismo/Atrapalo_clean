@@ -38,7 +38,7 @@ VER LOS 11 →
 Estrenos y todas las novedades de nuestra cartelera.
 
 CATAS Y EXPERIENCIAS
-SÁB 5 · 13:30
+MAÑANA · 13:30
 QUESOS VS VINOS
 Alberto Javier Santos
 ESTRENO
@@ -46,7 +46,7 @@ desde 35 €
 VER FECHAS
 →
 INFANTIL
-SÁB 5 · 17:00
+MAÑANA · 17:00
 MÁS MAGIA
 Rubén Reyeros
 ESTRENO
@@ -127,25 +127,8 @@ VER LOS 14 →
 
 Magia, mentalismo e hipnosis que te dejan sin palabras.
 
-MENTALISMO
+MAGIA
 HOY · 20:00
--10%
-SAL DE MI MENTE
-Fito Crawford
-★ 4,9
-desde 12 €
-VER FECHAS
-→
-MAGIA
-HOY · 21:30
-MILAGROS Y OTRAS MENTIRAS
-Mago Nicols
-★ 5,0
-desde 12 €
-VER FECHAS
-→
-MAGIA
-MAÑANA · 20:00
 -10%
 POWER: MAGIA Y MENTALISMO
 Mago Ponce
@@ -154,7 +137,7 @@ desde 10 €
 VER FECHAS
 →
 MENTALISMO
-MAÑANA · 22:30
+HOY · 22:30
 DESTINOS
 Adrian Gonzalo
 ★ 5,0
@@ -162,7 +145,7 @@ desde 12 €
 VER FECHAS
 →
 MAGIA
-MAÑANA · 23:00
+HOY · 23:00
 -10%
 DESCARADO. MAGIA CANALLA
 Carlos Devanti
@@ -171,7 +154,7 @@ desde 12 €
 VER FECHAS
 →
 MAGIA
-SÁB 5 · 20:00
+MAÑANA · 20:00
 MAGIA EN TU CARA
 Carlos Devanti
 ★ 4,9
@@ -179,7 +162,15 @@ desde 10 €
 VER FECHAS
 →
 MENTALISMO
-SÁB 5 · 23:00
+MAÑANA · 21:30
+SAL DE MI MENTE
+Fito Crawford
+★ 4,9
+desde 12 €
+VER FECHAS
+→
+MENTALISMO
+MAÑANA · 23:00
 MENTIROSO MAGIA MENTAL
 Carlos Devanti
 ★ 4,9
@@ -191,6 +182,14 @@ DOM 6 · 18:30
 ATRÉVETE. MAGIA MENTAL
 Vicente Lucca
 ★ 4,8
+desde 12 €
+VER FECHAS
+→
+MAGIA
+LUN 7 · 20:00
+MILAGROS Y OTRAS MENTIRAS
+Mago Nicols
+★ 5,0
 desde 12 €
 VER FECHAS
 →
@@ -248,7 +247,7 @@ VER LOS 12 →
 Magia infantil a partir de 3 años y espectáculos para bebés.
 
 BEBÉS
-SÁB 5 · 11:30
+MAÑANA · 11:30
 MILONGA BAJO EL MAR
 Ainhoa Sarmiento
 ★ 4,8
@@ -256,7 +255,7 @@ desde 7 €
 VER FECHAS
 →
 INFANTIL
-SÁB 5 · 12:00
+MAÑANA · 12:00
 PIEDRA, PAPEL O TIJERA
 Nicolás Vicente “Mago Nicols”
 ★ 4,9
@@ -264,7 +263,7 @@ desde 10 €
 VER FECHAS
 →
 INFANTIL
-SÁB 5 · 12:30
+MAÑANA · 12:30
 VA DE MAGIA. MAGO PONCE
 Mago Ponce
 ★ 4,9
@@ -272,7 +271,7 @@ desde 10 €
 VER FECHAS
 →
 INFANTIL
-SÁB 5 · 16:30
+MAÑANA · 16:30
 SOÑANDO MAGIA
 David Vega
 ★ 4,9
@@ -280,7 +279,7 @@ desde 10 €
 VER FECHAS
 →
 INFANTIL
-SÁB 5 · 17:00
+MAÑANA · 17:00
 MÁS MAGIA
 Rubén Reyeros
 ESTRENO
@@ -288,7 +287,7 @@ desde 10 €
 VER FECHAS
 →
 INFANTIL
-SÁB 5 · 18:00
+MAÑANA · 18:00
 FLIPOMAGIA
 Gerard Clúa
 ★ 4,7
@@ -296,7 +295,7 @@ desde 10 €
 VER FECHAS
 →
 INFANTIL
-SÁB 5 · 18:30
+MAÑANA · 18:30
 ALGUIEN DIJO ¿SUPERPODERES?
 Mago Ponce
 ★ 4,9
@@ -349,7 +348,7 @@ VER LOS 22 →
 Las mejores propuestas de humor.
 
 HUMOR
-MAÑANA · 19:00
+HOY · 19:00
 TODXS NOS VAMOS A MORIR
 Noelia Marló
 ★ 5,0
@@ -357,7 +356,7 @@ desde 15 €
 VER FECHAS
 →
 HUMOR
-MAÑANA · 21:00
+HOY · 21:00
 -10%
 CORAZÓN EN REBAJAS
 Laura Alcocer
@@ -366,7 +365,7 @@ desde 12 €
 VER FECHAS
 →
 HUMOR
-MAÑANA · 21:30
+HOY · 21:30
 HUEVOS ROTOS
 Samuel Buitrago y Adrián Portolés
 ★ 5,0
@@ -374,7 +373,7 @@ desde 12 €
 VER FECHAS
 →
 CATAS Y EXPERIENCIAS
-SÁB 5 · 13:30
+MAÑANA · 13:30
 QUESOS VS VINOS
 Alberto Javier Santos
 ESTRENO
@@ -382,7 +381,7 @@ desde 35 €
 VER FECHAS
 →
 HUMOR
-SÁB 5 · 19:30
+MAÑANA · 19:30
 AFTER KIKI
 Casaris Paz, Jorge Alvariñas
 ★ 4,8
@@ -390,7 +389,7 @@ desde 14 €
 VER FECHAS
 →
 HUMOR
-SÁB 5 · 21:00
+MAÑANA · 21:00
 MISS DESGRACIAS
 María Simón
 ★ 5,0
@@ -398,7 +397,7 @@ desde 14 €
 VER FECHAS
 →
 HUMOR
-SÁB 5 · 22:30
+MAÑANA · 22:30
 SOY UNA PERSONA HORRIBLE
 Sara González
 ★ 4,7
@@ -522,16 +521,8 @@ VER LOS 8 →
 
 Impro, danza, drama, cortos y otras propuestas para descubrir algo diferente.
 
-IMPRO
-HOY · 21:15
-IMPROCAFÉ SHOW
-Teban Arroyo, Fran Cano, Noel León, Jorge López, Javi Palomino, Isa Aulló, Noneh Herrero, María Márquez, Pablo Acevedo
-★ 4,9
-desde 12 €
-VER FECHAS
-→
 CATAS Y EXPERIENCIAS
-SÁB 5 · 13:30
+MAÑANA · 13:30
 QUESOS VS VINOS
 Alberto Javier Santos
 ESTRENO
@@ -552,6 +543,14 @@ MICRODANZAS 4.0
 Claudia León, Dahiana Betancourt, Sofia Barbieri, Mathi Lachama, Semilla, Bo, Celia Cabezas, Maite Felipe y Martín Barriuso
 ★ 4,8
 desde 10 €
+VER FECHAS
+→
+IMPRO
+JUE 10 · 21:15
+IMPROCAFÉ SHOW
+Teban Arroyo, Fran Cano, Noel León, Jorge López, Javi Palomino, Isa Aulló, Noneh Herrero, María Márquez, Pablo Acevedo
+★ 4,9
+desde 12 €
 VER FECHAS
 →
 CINE
@@ -727,7 +726,7 @@ HTML_HEAD:
 	<link rel="stylesheet" href="/css/style.css?25082029">
 	<link rel="stylesheet" href="/css/font-awesome.css">
 
-	<script type="text/javascript" async="" charset="utf-8" src="https://www.gstatic.com/recaptcha/releases/DqDoLJqJmjhqr0vRwNZ2MCHA/recaptcha__es.js" crossorigin="anonymous" integrity="sha384-i/pzQd9yXaF4YJKjgwZnirzbnHFJVcV7xWx5ZG/4PsUh39iq1QuGX0/kQYjMub19"></script><script type="text/javascript" async="" src="https://www.googletagmanager.com/gtag/js?id=G-K16Q7JZ75Q&amp;cx=c&amp;gtm=4e6c11"></script><script type="text/javascript" async="" src="https://cdn.cookie-script.com/s/1f7f392095044d6a7d04b33d813094f7.js"></script><script async="" src="https://www.googletagmanager.com/gtm.js?id=GTM-KC33CRBV"></script><script>var pathSeccion= "/cartelera/";var root_path="/";var isLogged= 0;</script>
+	<script type="text/javascript" async="" charset="utf-8" src="https://www.gstatic.com/recaptcha/releases/DqDoLJqJmjhqr0vRwNZ2MCHA/recaptcha__es.js" crossorigin="anonymous" integrity="sha384-i/pzQd9yXaF4YJKjgwZnirzbnHFJVcV7xWx5ZG/4PsUh39iq1QuGX0/kQYjMub19"></script><script type="text/javascript" async="" src="https://www.googletagmanager.com/gtag/js?id=G-K16Q7JZ75Q&amp;cx=c&amp;gtm=4e6c21"></script><script type="text/javascript" async="" src="https://cdn.cookie-script.com/s/1f7f392095044d6a7d04b33d813094f7.js"></script><script async="" src="https://www.googletagmanager.com/gtm.js?id=GTM-KC33CRBV"></script><script>var pathSeccion= "/cartelera/";var root_path="/";var isLogged= 0;</script>
 	<script src="/js/modernizr.js"></script>
 	<script defer="" src="/js/jquery-3.6.1.min.js"></script>
 				<script defer="" src="//ajax.googleapis.com/ajax/libs/jqueryui/1.11.2/jquery-ui.min.js"></script>
@@ -811,7 +810,7 @@ HTML_HEAD:
                                     <span>Bonos</span>&nbsp;
                                     <i class="fa fa-angle-down" aria-hidden="true"></i>
                                 </button>
-                                <div id="dropdown-9" class="dropdown2 dropdown  fondoverde">
+                                <div id="dropdown-9" class="dropdown2 dropdown  fondonaranja">
                                     <ul role="menu">
                                                                                                                                 <li role="menuitem">
                                                 <a class="dropdown-link" href="/bono-adultos/" target="_self">
@@ -823,4 +822,4 @@ HTML_HEAD:
                                                     <span>Bono Familiar</span>
                                                 </a>
                                             </li>
-                             
+                           
