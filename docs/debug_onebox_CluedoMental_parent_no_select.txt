@@ -37,14 +37,6 @@ VER LOS 11 →
 
 Estrenos y todas las novedades de nuestra cartelera.
 
-INFANTIL
-MAÑANA · 13:30
-MÁS MAGIA
-Rubén Reyeros
-ESTRENO
-desde 10 €
-VER FECHAS
-→
 SHOWS IN ENGLISH
 MIÉ 9 · 19:00
 MADRID IS MAGIC
@@ -59,6 +51,14 @@ CAPERUCITA MOZART
 Andrea Carpintero, Pedro Lluch, Paula Girona
 ESTRENO
 desde 12 €
+VER FECHAS
+→
+INFANTIL
+SÁB 12 · 17:00
+MÁS MAGIA
+Rubén Reyeros
+ESTRENO
+desde 10 €
 VER FECHAS
 →
 MAGIA
@@ -126,14 +126,6 @@ VER LOS 14 →
 
 Magia, mentalismo e hipnosis que te dejan sin palabras.
 
-MAGIA
-HOY · 20:00
-POWER: MAGIA Y MENTALISMO
-Mago Ponce
-★ 5,0
-desde 10 €
-VER FECHAS
-→
 MENTALISMO
 HOY · 21:00
 DESTINOS
@@ -181,6 +173,14 @@ MENTIROSO MAGIA MENTAL
 Carlos Devanti
 ★ 4,9
 desde 14 €
+VER FECHAS
+→
+MAGIA
+MAR 8 · 18:00
+POWER: MAGIA Y MENTALISMO
+Mago Ponce
+★ 5,0
+desde 10 €
 VER FECHAS
 →
 SHOWS IN ENGLISH
@@ -244,46 +244,6 @@ VER LOS 12 →
 
 Magia infantil a partir de 3 años y espectáculos para bebés.
 
-INFANTIL
-HOY · 12:00
-SOÑANDO MAGIA
-David Vega
-★ 4,9
-desde 10 €
-VER FECHAS
-→
-INFANTIL
-HOY · 12:30
-ALGUIEN DIJO ¿SUPERPODERES?
-Mago Ponce
-★ 4,9
-desde 10 €
-VER FECHAS
-→
-INFANTIL
-HOY · 16:30
-VA DE MAGIA. MAGO PONCE
-Mago Ponce
-★ 4,9
-desde 10 €
-VER FECHAS
-→
-INFANTIL
-HOY · 17:00
-PIEDRA, PAPEL O TIJERA
-Nicolás Vicente “Mago Nicols”
-★ 4,9
-desde 10 €
-VER FECHAS
-→
-INFANTIL
-HOY · 18:00
-FLIPOMAGIA
-Gerard Clúa
-★ 4,7
-desde 10 €
-VER FECHAS
-→
 BEBÉS
 MAÑANA · 11:30
 MILONGA BAJO EL MAR
@@ -293,10 +253,26 @@ desde 7 €
 VER FECHAS
 →
 INFANTIL
-MAÑANA · 13:30
-MÁS MAGIA
-Rubén Reyeros
-ESTRENO
+MAÑANA · 12:00
+PIEDRA, PAPEL O TIJERA
+Nicolás Vicente “Mago Nicols”
+★ 4,9
+desde 10 €
+VER FECHAS
+→
+INFANTIL
+MAÑANA · 12:30
+VA DE MAGIA. MAGO PONCE
+Mago Ponce
+★ 4,9
+desde 10 €
+VER FECHAS
+→
+INFANTIL
+MAÑANA · 16:30
+SOÑANDO MAGIA
+David Vega
+★ 4,9
 desde 10 €
 VER FECHAS
 →
@@ -305,6 +281,14 @@ MAÑANA · 17:00
 MAGIA Y DESVARIOS VARIOS
 Joaco Showman
 ★ 5,0
+desde 10 €
+VER FECHAS
+→
+INFANTIL
+MAÑANA · 18:00
+ALGUIEN DIJO ¿SUPERPODERES?
+Mago Ponce
+★ 4,9
 desde 10 €
 VER FECHAS
 →
@@ -340,20 +324,27 @@ ESTRENO
 desde 12 €
 VER FECHAS
 →
+INFANTIL
+SÁB 12 · 17:00
+MÁS MAGIA
+Rubén Reyeros
+ESTRENO
+desde 10 €
+VER FECHAS
+→
+INFANTIL
+SÁB 12 · 18:00
+FLIPOMAGIA
+Gerard Clúa
+★ 4,7
+desde 10 €
+VER FECHAS
+→
 PARA REIRTE
 VER LOS 22 →
 
 Las mejores propuestas de humor.
 
-HUMOR
-HOY · 19:30
--10%
-CORAZÓN EN REBAJAS
-Laura Alcocer
-★ 4,8
-desde 12 €
-VER FECHAS
-→
 HUMOR
 MAÑANA · 19:30
 SOY UNA PERSONA HORRIBLE
@@ -376,6 +367,14 @@ TODXS NOS VAMOS A MORIR
 Noelia Marló
 ★ 5,0
 desde 15 €
+VER FECHAS
+→
+HUMOR
+VIE 11 · 21:00
+CORAZÓN EN REBAJAS
+Laura Alcocer
+★ 4,8
+desde 12 €
 VER FECHAS
 →
 HUMOR
@@ -518,14 +517,6 @@ VER LOS 8 →
 
 Impro, danza, drama, cortos y otras propuestas para descubrir algo diferente.
 
-IMPRO
-HOY · 14:00
-LA COCINA DE IMPROCAFÉ
-Alumnos y alumnas de la compañía de Improcafé
-★ 4,8
-desde 5 €
-VER FECHAS
-→
 DANZA
 MIÉ 9 · 21:00
 MICRODANZAS 4.0
@@ -540,6 +531,14 @@ IMPROCAFÉ SHOW
 Teban Arroyo, Fran Cano, Noel León, Jorge López, Javi Palomino, Isa Aulló, Noneh Herrero, María Márquez, Pablo Acevedo
 ★ 4,9
 desde 12 €
+VER FECHAS
+→
+IMPRO
+DOM 13 · 14:00
+LA COCINA DE IMPROCAFÉ
+Alumnos y alumnas de la compañía de Improcafé
+★ 4,8
+desde 5 €
 VER FECHAS
 →
 CINE
@@ -806,7 +805,7 @@ HTML_HEAD:
                                     <span>Bonos</span>&nbsp;
                                     <i class="fa fa-angle-down" aria-hidden="true"></i>
                                 </button>
-                                <div id="dropdown-9" class="dropdown2 dropdown  fondoverde">
+                                <div id="dropdown-9" class="dropdown2 dropdown  fondonaranja">
                                     <ul role="menu">
                                                                                                                                 <li role="menuitem">
                                                 <a class="dropdown-link" href="/bono-adultos/" target="_self">
@@ -818,4 +817,4 @@ HTML_HEAD:
                                                     <span>Bono Familiar</span>
                                                 </a>
                                             </li>
-                             
+                           
