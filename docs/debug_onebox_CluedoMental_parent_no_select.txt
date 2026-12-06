@@ -126,14 +126,6 @@ VER LOS 14 →
 
 Magia, mentalismo e hipnosis que te dejan sin palabras.
 
-MENTALISMO
-HOY · 18:30
-ATRÉVETE. MAGIA MENTAL
-Vicente Lucca
-★ 4,8
-desde 12 €
-VER FECHAS
-→
 MAGIA
 HOY · 20:00
 POWER: MAGIA Y MENTALISMO
@@ -231,6 +223,14 @@ David Vega
 desde 10 €
 VER FECHAS
 →
+MENTALISMO
+DOM 13 · 18:30
+ATRÉVETE. MAGIA MENTAL
+Vicente Lucca
+★ 4,8
+desde 12 €
+VER FECHAS
+→
 DRAMA
 DOM 13 · 19:30
 METUS. LA CARA MÁS DESCONOCIDA DEL MIEDO
@@ -244,14 +244,6 @@ VER LOS 12 →
 
 Magia infantil a partir de 3 años y espectáculos para bebés.
 
-BEBÉS
-HOY · 11:30
-ESTRELLAS Y SOÑAR
-Laura Alcocer
-★ 4,7
-desde 7 €
-VER FECHAS
-→
 INFANTIL
 HOY · 12:00
 SOÑANDO MAGIA
@@ -328,6 +320,14 @@ BEBÉS
 MAR 8 · 11:30
 FANTASÍA
 Belén Martínez
+★ 4,7
+desde 7 €
+VER FECHAS
+→
+BEBÉS
+SÁB 12 · 11:30
+ESTRELLAS Y SOÑAR
+Laura Alcocer
 ★ 4,7
 desde 7 €
 VER FECHAS
@@ -806,7 +806,7 @@ HTML_HEAD:
                                     <span>Bonos</span>&nbsp;
                                     <i class="fa fa-angle-down" aria-hidden="true"></i>
                                 </button>
-                                <div id="dropdown-9" class="dropdown2 dropdown  fondonaranja">
+                                <div id="dropdown-9" class="dropdown2 dropdown  fondoverde">
                                     <ul role="menu">
                                                                                                                                 <li role="menuitem">
                                                 <a class="dropdown-link" href="/bono-adultos/" target="_self">
@@ -818,4 +818,4 @@ HTML_HEAD:
                                                     <span>Bono Familiar</span>
                                                 </a>
                                             </li>
-                           
+                             
