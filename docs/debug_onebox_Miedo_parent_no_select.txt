@@ -38,7 +38,7 @@ VER LOS 11 →
 Estrenos y todas las novedades de nuestra cartelera.
 
 SHOWS IN ENGLISH
-MIÉ 9 · 19:00
+MAÑANA · 19:00
 MADRID IS MAGIC
 Carlos Devanti
 ESTRENO
@@ -127,6 +127,30 @@ VER LOS 14 →
 Magia, mentalismo e hipnosis que te dejan sin palabras.
 
 MAGIA
+HOY · 18:00
+POWER: MAGIA Y MENTALISMO
+Mago Ponce
+★ 5,0
+desde 10 €
+VER FECHAS
+→
+MENTALISMO
+HOY · 18:30
+MENTIROSO MAGIA MENTAL
+Carlos Devanti
+★ 4,9
+desde 14 €
+VER FECHAS
+→
+MENTALISMO
+HOY · 19:30
+DESTINOS
+Adrian Gonzalo
+★ 5,0
+desde 12 €
+VER FECHAS
+→
+MAGIA
 HOY · 20:00
 MILAGROS Y OTRAS MENTIRAS
 Mago Nicols
@@ -134,49 +158,8 @@ Mago Nicols
 desde 12 €
 VER FECHAS
 →
-MENTALISMO
-HOY · 21:00
-SAL DE MI MENTE
-Fito Crawford
-★ 4,9
-desde 12 €
-VER FECHAS
-→
-MAGIA
-HOY · 21:30
--10%
-DESCARADO. MAGIA CANALLA
-Carlos Devanti
-★ 5,0
-desde 12 €
-VER FECHAS
-→
-MENTALISMO
-HOY · 22:30
-DESTINOS
-Adrian Gonzalo
-★ 5,0
-desde 12 €
-VER FECHAS
-→
-MENTALISMO
-HOY · 23:00
-MENTIROSO MAGIA MENTAL
-Carlos Devanti
-★ 4,9
-desde 14 €
-VER FECHAS
-→
-MAGIA
-MAÑANA · 18:00
-POWER: MAGIA Y MENTALISMO
-Mago Ponce
-★ 5,0
-desde 10 €
-VER FECHAS
-→
 SHOWS IN ENGLISH
-MIÉ 9 · 19:00
+MAÑANA · 19:00
 MADRID IS MAGIC
 Carlos Devanti
 ESTRENO
@@ -184,7 +167,7 @@ desde 12 €
 VER FECHAS
 →
 MENTALISMO
-MIÉ 9 · 20:30
+MAÑANA · 20:30
 GOLDEN TICKET. TIENE QUE SER MAGIA
 Chap Magic
 ESTRENO
@@ -192,9 +175,25 @@ desde 12 €
 VER FECHAS
 →
 MENTALISMO
+JUE 10 · 20:00
+SAL DE MI MENTE
+Fito Crawford
+★ 4,9
+desde 12 €
+VER FECHAS
+→
+MENTALISMO
 VIE 11 · 22:30
 HACKEANDO MENTES
 Antonio Martínez Salinas
+★ 5,0
+desde 12 €
+VER FECHAS
+→
+MAGIA
+SÁB 12 · 20:00
+DESCARADO. MAGIA CANALLA
+Carlos Devanti
 ★ 5,0
 desde 12 €
 VER FECHAS
@@ -246,14 +245,30 @@ Magia infantil a partir de 3 años y espectáculos para bebés.
 
 BEBÉS
 HOY · 11:30
-MILONGA BAJO EL MAR
-Ainhoa Sarmiento
-★ 4,8
+FANTASÍA
+Belén Martínez
+★ 4,7
 desde 7 €
 VER FECHAS
 →
 INFANTIL
 HOY · 12:00
+SOÑANDO MAGIA
+David Vega
+★ 4,9
+desde 10 €
+VER FECHAS
+→
+INFANTIL
+HOY · 12:30
+ALGUIEN DIJO ¿SUPERPODERES?
+Mago Ponce
+★ 4,9
+desde 10 €
+VER FECHAS
+→
+INFANTIL
+HOY · 13:30
 PIEDRA, PAPEL O TIJERA
 Nicolás Vicente “Mago Nicols”
 ★ 4,9
@@ -261,17 +276,9 @@ desde 10 €
 VER FECHAS
 →
 INFANTIL
-HOY · 12:30
+HOY · 16:30
 VA DE MAGIA. MAGO PONCE
 Mago Ponce
-★ 4,9
-desde 10 €
-VER FECHAS
-→
-INFANTIL
-HOY · 16:30
-SOÑANDO MAGIA
-David Vega
 ★ 4,9
 desde 10 €
 VER FECHAS
@@ -282,30 +289,6 @@ MAGIA Y DESVARIOS VARIOS
 Joaco Showman
 ★ 5,0
 desde 10 €
-VER FECHAS
-→
-INFANTIL
-HOY · 18:00
-ALGUIEN DIJO ¿SUPERPODERES?
-Mago Ponce
-★ 4,9
-desde 10 €
-VER FECHAS
-→
-INFANTIL
-HOY · 18:30
-LUCES, CÁMARA Y MAGIA
-Carlos Devanti
-★ 4,9
-desde 10 €
-VER FECHAS
-→
-BEBÉS
-MAÑANA · 11:30
-FANTASÍA
-Belén Martínez
-★ 4,7
-desde 7 €
 VER FECHAS
 →
 BEBÉS
@@ -340,19 +323,27 @@ Gerard Clúa
 desde 10 €
 VER FECHAS
 →
+INFANTIL
+SÁB 12 · 18:30
+LUCES, CÁMARA Y MAGIA
+Carlos Devanti
+★ 4,9
+desde 10 €
+VER FECHAS
+→
+BEBÉS
+SÁB 19 · 11:30
+MILONGA BAJO EL MAR
+Ainhoa Sarmiento
+★ 4,8
+desde 7 €
+VER FECHAS
+→
 PARA REIRTE
 VER LOS 22 →
 
 Las mejores propuestas de humor.
 
-HUMOR
-HOY · 19:30
-SOY UNA PERSONA HORRIBLE
-Sara González
-★ 4,7
-desde 12 €
-VER FECHAS
-→
 HUMOR
 JUE 10 · 19:30
 CUENTOS DEL FIN DEL MUNDO
@@ -506,6 +497,13 @@ desde 10 €
 VER FECHAS
 →
 HUMOR
+SOY UNA PERSONA HORRIBLE
+Sara González
+★ 4,7
+desde 10 €
+VER FECHAS
+→
+HUMOR
 TÍA, NADIE ES PERFECTA
 Almudena Alcocer, Maria Francés, Julia Olcina, Yaiza de la Torre y Alejandra Lozano
 ESTRENO
@@ -518,7 +516,7 @@ VER LOS 8 →
 Impro, danza, drama, cortos y otras propuestas para descubrir algo diferente.
 
 DANZA
-MIÉ 9 · 21:00
+MAÑANA · 21:00
 MICRODANZAS 4.0
 Claudia León, Dahiana Betancourt, Sofia Barbieri, Mathi Lachama, Semilla, Bo, Celia Cabezas, Maite Felipe y Martín Barriuso
 ★ 4,8
@@ -721,7 +719,7 @@ HTML_HEAD:
 	<link rel="stylesheet" href="/css/style.css?25082029">
 	<link rel="stylesheet" href="/css/font-awesome.css">
 
-	<script type="text/javascript" async="" charset="utf-8" src="https://www.gstatic.com/recaptcha/releases/DqDoLJqJmjhqr0vRwNZ2MCHA/recaptcha__es.js" crossorigin="anonymous" integrity="sha384-i/pzQd9yXaF4YJKjgwZnirzbnHFJVcV7xWx5ZG/4PsUh39iq1QuGX0/kQYjMub19"></script><script type="text/javascript" async="" src="https://www.googletagmanager.com/gtag/js?id=G-K16Q7JZ75Q&amp;cx=c&amp;gtm=4e6c21"></script><script type="text/javascript" async="" src="https://cdn.cookie-script.com/s/1f7f392095044d6a7d04b33d813094f7.js"></script><script async="" src="https://www.googletagmanager.com/gtm.js?id=GTM-KC33CRBV"></script><script>var pathSeccion= "/cartelera/";var root_path="/";var isLogged= 0;</script>
+	<script type="text/javascript" async="" charset="utf-8" src="https://www.gstatic.com/recaptcha/releases/iIMlVqyIGPIhVKfa-y7tyNNN/recaptcha__es.js" crossorigin="anonymous" integrity="sha384-tkQxC6GH2a5vLbT3irqCsUquU8vNnUPOwsnMA/irh+Jg0Fs8zug9YNhsl2mysvMB"></script><script type="text/javascript" async="" src="https://www.googletagmanager.com/gtag/js?id=G-K16Q7JZ75Q&amp;cx=c&amp;gtm=4e6c41"></script><script type="text/javascript" async="" src="https://cdn.cookie-script.com/s/1f7f392095044d6a7d04b33d813094f7.js"></script><script async="" src="https://www.googletagmanager.com/gtm.js?id=GTM-KC33CRBV"></script><script>var pathSeccion= "/cartelera/";var root_path="/";var isLogged= 0;</script>
 	<script src="/js/modernizr.js"></script>
 	<script defer="" src="/js/jquery-3.6.1.min.js"></script>
 				<script defer="" src="//ajax.googleapis.com/ajax/libs/jqueryui/1.11.2/jquery-ui.min.js"></script>
