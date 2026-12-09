@@ -33,18 +33,10 @@ Para reirte
 Para descubrir
 Algo breve
 NOVEDADES
-VER LOS 11 →
+VER LOS 10 →
 
 Estrenos y todas las novedades de nuestra cartelera.
 
-SHOWS IN ENGLISH
-HOY · 19:00
-MADRID IS MAGIC
-Carlos Devanti
-ESTRENO
-desde 12 €
-VER FECHAS
-→
 INFANTIL
 SÁB 12 · 12:30
 CAPERUCITA MOZART
@@ -122,27 +114,10 @@ desde 10 €
 VER FECHAS
 →
 PARA SORPRENDERTE
-VER LOS 14 →
+VER LOS 13 →
 
 Magia, mentalismo e hipnosis que te dejan sin palabras.
 
-SHOWS IN ENGLISH
-HOY · 19:00
-MADRID IS MAGIC
-Carlos Devanti
-ESTRENO
-desde 12 €
-VER FECHAS
-→
-MENTALISMO
-HOY · 20:30
--20%
-GOLDEN TICKET. TIENE QUE SER MAGIA
-Chap Magic
-ESTRENO
-desde 12 €
-VER FECHAS
-→
 MENTALISMO
 MAÑANA · 20:00
 SAL DE MI MENTE
@@ -196,6 +171,7 @@ VER FECHAS
 →
 MENTALISMO
 SÁB 12 · 23:00
+-10%
 SADIISTIC
 Rubén Reyeros
 ESTRENO
@@ -240,6 +216,14 @@ MAGIA EN TU CARA
 Carlos Devanti
 ★ 4,9
 desde 10 €
+VER FECHAS
+→
+MENTALISMO
+MIÉ 16 · 20:30
+GOLDEN TICKET. TIENE QUE SER MAGIA
+Chap Magic
+ESTRENO
+desde 12 €
 VER FECHAS
 →
 CON NIÑOS
@@ -415,7 +399,7 @@ VER FECHAS
 →
 MUSICAL
 SÁB 19 · 23:00
-LA NUEVA OBRA DE DIANA DARDO
+TODAS LAS MUJERES QUE FUI
 Comedia musical drag
 ESTRENO
 desde 18 €
@@ -514,14 +498,6 @@ VER LOS 8 →
 
 Impro, danza, drama, cortos y otras propuestas para descubrir algo diferente.
 
-DANZA
-HOY · 21:00
-MICRODANZAS 4.0
-Claudia León, Dahiana Betancourt, Sofia Barbieri, Mathi Lachama, Semilla, Bo, Celia Cabezas, Maite Felipe y Martín Barriuso
-★ 4,8
-desde 10 €
-VER FECHAS
-→
 IMPRO
 MAÑANA · 21:15
 -20%
@@ -545,6 +521,14 @@ CORTOS CON Ñ
 Festival de cortometrajes
 ★ 4,3
 desde 6 €
+VER FECHAS
+→
+DANZA
+MIÉ 16 · 21:00
+MICRODANZAS 4.0
+Claudia León, Dahiana Betancourt, Sofia Barbieri, Mathi Lachama, Semilla, Bo, Celia Cabezas, Maite Felipe y Martín Barriuso
+★ 4,8
+desde 10 €
 VER FECHAS
 →
 IMPRO
@@ -591,7 +575,7 @@ VER FECHAS
 →
 Por plan
 Todos
-55
+54
 AYUDA
 PREGUNTAS FRECUENTES
 ¿Por qué cobráis gastos de gestión?
@@ -719,7 +703,7 @@ HTML_HEAD:
 	<link rel="stylesheet" href="/css/style.css?25082029">
 	<link rel="stylesheet" href="/css/font-awesome.css">
 
-	<script type="text/javascript" async="" charset="utf-8" src="https://www.gstatic.com/recaptcha/releases/iIMlVqyIGPIhVKfa-y7tyNNN/recaptcha__es.js" crossorigin="anonymous" integrity="sha384-tkQxC6GH2a5vLbT3irqCsUquU8vNnUPOwsnMA/irh+Jg0Fs8zug9YNhsl2mysvMB"></script><script type="text/javascript" async="" src="https://www.googletagmanager.com/gtag/js?id=G-K16Q7JZ75Q&amp;cx=c&amp;gtm=4e6c71"></script><script type="text/javascript" async="" src="https://cdn.cookie-script.com/s/1f7f392095044d6a7d04b33d813094f7.js"></script><script async="" src="https://www.googletagmanager.com/gtm.js?id=GTM-KC33CRBV"></script><script>var pathSeccion= "/cartelera/";var root_path="/";var isLogged= 0;</script>
+	<script type="text/javascript" async="" charset="utf-8" src="https://www.gstatic.com/recaptcha/releases/DqDoLJqJmjhqr0vRwNZ2MCHA/recaptcha__es.js" crossorigin="anonymous" integrity="sha384-i/pzQd9yXaF4YJKjgwZnirzbnHFJVcV7xWx5ZG/4PsUh39iq1QuGX0/kQYjMub19"></script><script type="text/javascript" async="" src="https://www.googletagmanager.com/gtag/js?id=G-K16Q7JZ75Q&amp;cx=c&amp;gtm=4e6c80"></script><script type="text/javascript" async="" src="https://cdn.cookie-script.com/s/1f7f392095044d6a7d04b33d813094f7.js"></script><script async="" src="https://www.googletagmanager.com/gtm.js?id=GTM-KC33CRBV"></script><script>var pathSeccion= "/cartelera/";var root_path="/";var isLogged= 0;</script>
 	<script src="/js/modernizr.js"></script>
 	<script defer="" src="/js/jquery-3.6.1.min.js"></script>
 				<script defer="" src="//ajax.googleapis.com/ajax/libs/jqueryui/1.11.2/jquery-ui.min.js"></script>
@@ -803,7 +787,7 @@ HTML_HEAD:
                                     <span>Bonos</span>&nbsp;
                                     <i class="fa fa-angle-down" aria-hidden="true"></i>
                                 </button>
-                                <div id="dropdown-9" class="dropdown2 dropdown  fondoverde">
+                                <div id="dropdown-9" class="dropdown2 dropdown  fondonaranja">
                                     <ul role="menu">
                                                                                                                                 <li role="menuitem">
                                                 <a class="dropdown-link" href="/bono-adultos/" target="_self">
@@ -815,4 +799,4 @@ HTML_HEAD:
                                                     <span>Bono Familiar</span>
                                                 </a>
                                             </li>
-                             
+                           
