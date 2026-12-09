@@ -38,7 +38,7 @@ VER LOS 11 →
 Estrenos y todas las novedades de nuestra cartelera.
 
 SHOWS IN ENGLISH
-MAÑANA · 19:00
+HOY · 19:00
 MADRID IS MAGIC
 Carlos Devanti
 ESTRENO
@@ -127,7 +127,7 @@ VER LOS 14 →
 Magia, mentalismo e hipnosis que te dejan sin palabras.
 
 SHOWS IN ENGLISH
-MAÑANA · 19:00
+HOY · 19:00
 MADRID IS MAGIC
 Carlos Devanti
 ESTRENO
@@ -135,7 +135,7 @@ desde 12 €
 VER FECHAS
 →
 MENTALISMO
-MAÑANA · 20:30
+HOY · 20:30
 -20%
 GOLDEN TICKET. TIENE QUE SER MAGIA
 Chap Magic
@@ -144,7 +144,7 @@ desde 12 €
 VER FECHAS
 →
 MENTALISMO
-JUE 10 · 20:00
+MAÑANA · 20:00
 SAL DE MI MENTE
 Fito Crawford
 ★ 4,9
@@ -152,7 +152,7 @@ desde 12 €
 VER FECHAS
 →
 MAGIA
-JUE 10 · 21:30
+MAÑANA · 21:30
 -40%
 MILAGROS Y OTRAS MENTIRAS
 Mago Nicols
@@ -349,7 +349,7 @@ VER LOS 21 →
 Las mejores propuestas de humor.
 
 HUMOR
-JUE 10 · 19:30
+MAÑANA · 19:30
 CUENTOS DEL FIN DEL MUNDO
 Alejandra Arias, Teresa Ponce de León, Jaime Páramo y Miguel Carbajo.
 ★ 5,0
@@ -515,7 +515,7 @@ VER LOS 8 →
 Impro, danza, drama, cortos y otras propuestas para descubrir algo diferente.
 
 DANZA
-MAÑANA · 21:00
+HOY · 21:00
 MICRODANZAS 4.0
 Claudia León, Dahiana Betancourt, Sofia Barbieri, Mathi Lachama, Semilla, Bo, Celia Cabezas, Maite Felipe y Martín Barriuso
 ★ 4,8
@@ -523,7 +523,7 @@ desde 10 €
 VER FECHAS
 →
 IMPRO
-JUE 10 · 21:15
+MAÑANA · 21:15
 -20%
 IMPROCAFÉ SHOW
 Teban Arroyo, Fran Cano, Noel León, Jorge López, Javi Palomino, Isa Aulló, Noneh Herrero, María Márquez, Pablo Acevedo
@@ -719,7 +719,7 @@ HTML_HEAD:
 	<link rel="stylesheet" href="/css/style.css?25082029">
 	<link rel="stylesheet" href="/css/font-awesome.css">
 
-	<script type="text/javascript" async="" charset="utf-8" src="https://www.gstatic.com/recaptcha/releases/iIMlVqyIGPIhVKfa-y7tyNNN/recaptcha__es.js" crossorigin="anonymous" integrity="sha384-tkQxC6GH2a5vLbT3irqCsUquU8vNnUPOwsnMA/irh+Jg0Fs8zug9YNhsl2mysvMB"></script><script type="text/javascript" async="" src="https://www.googletagmanager.com/gtag/js?id=G-K16Q7JZ75Q&amp;cx=c&amp;gtm=4e6c70"></script><script type="text/javascript" async="" src="https://cdn.cookie-script.com/s/1f7f392095044d6a7d04b33d813094f7.js"></script><script async="" src="https://www.googletagmanager.com/gtm.js?id=GTM-KC33CRBV"></script><script>var pathSeccion= "/cartelera/";var root_path="/";var isLogged= 0;</script>
+	<script type="text/javascript" async="" charset="utf-8" src="https://www.gstatic.com/recaptcha/releases/iIMlVqyIGPIhVKfa-y7tyNNN/recaptcha__es.js" crossorigin="anonymous" integrity="sha384-tkQxC6GH2a5vLbT3irqCsUquU8vNnUPOwsnMA/irh+Jg0Fs8zug9YNhsl2mysvMB"></script><script type="text/javascript" async="" src="https://www.googletagmanager.com/gtag/js?id=G-K16Q7JZ75Q&amp;cx=c&amp;gtm=4e6c71"></script><script type="text/javascript" async="" src="https://cdn.cookie-script.com/s/1f7f392095044d6a7d04b33d813094f7.js"></script><script async="" src="https://www.googletagmanager.com/gtm.js?id=GTM-KC33CRBV"></script><script>var pathSeccion= "/cartelera/";var root_path="/";var isLogged= 0;</script>
 	<script src="/js/modernizr.js"></script>
 	<script defer="" src="/js/jquery-3.6.1.min.js"></script>
 				<script defer="" src="//ajax.googleapis.com/ajax/libs/jqueryui/1.11.2/jquery-ui.min.js"></script>
