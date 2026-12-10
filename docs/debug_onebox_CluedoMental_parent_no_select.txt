@@ -33,7 +33,7 @@ Para reirte
 Para descubrir
 Algo breve
 NOVEDADES
-VER LOS 10 →
+VER LOS 6 →
 
 Estrenos y todas las novedades de nuestra cartelera.
 
@@ -55,10 +55,11 @@ VER FECHAS
 →
 MAGIA
 DOM 13 · 18:00
+-10%
 DAVID VEGA. NO SOLO ES MAGIA
 David Vega
 ★ 4,9
-desde 10 €
+desde 12 €
 VER FECHAS
 →
 DRAMA
@@ -82,34 +83,6 @@ MAR 15 · 21:00
 CABÁRCENO
 Irene Muro y Óscar Fervaz
 ESTRENO
-desde 10 €
-VER FECHAS
-→
-DRAMA
-EL GÉ
-Avelino Piedad
-★ 4,6
-desde 10 €
-VER FECHAS
-→
-HUMOR
-PAREJAS
-Carlos Soto, Pilar Manzanares, Ester Marfil, Paula Fernández, Ana García, Mª Ángeles Lucas, Laura Albor, Ana Elena, Rosa Millet, Luis Belda, Mª Ángeles Núñez
-★ 5,0
-desde 10 €
-VER FECHAS
-→
-CATAS Y EXPERIENCIAS
-QUESOS VS VINOS
-Alberto Javier Santos
-ESTRENO
-desde 10 €
-VER FECHAS
-→
-DANZA
-REFORMA - I RESIDENCIA DE CREACIÓN LEDJ
-Maite Felipe y Martín Barriuso Producción musical: Pablo González Toledo
-★ 5,0
 desde 10 €
 VER FECHAS
 →
@@ -180,10 +153,11 @@ VER FECHAS
 →
 MAGIA
 DOM 13 · 18:00
+-10%
 DAVID VEGA. NO SOLO ES MAGIA
 David Vega
 ★ 4,9
-desde 10 €
+desde 12 €
 VER FECHAS
 →
 MENTALISMO
@@ -305,6 +279,7 @@ VER FECHAS
 →
 INFANTIL
 DOM 13 · 16:30
+-10%
 VA DE MAGIA. MAGO PONCE
 Mago Ponce
 ★ 4,9
@@ -328,7 +303,7 @@ desde 7 €
 VER FECHAS
 →
 PARA REIRTE
-VER LOS 21 →
+VER LOS 14 →
 
 Las mejores propuestas de humor.
 
@@ -414,6 +389,14 @@ desde 14 €
 VER FECHAS
 →
 HUMOR
+SÁB 2 · 21:00
+SOY UNA PERSONA HORRIBLE
+Sara González
+★ 4,7
+desde 12 €
+VER FECHAS
+→
+HUMOR
 DOM 3 · 21:00
 HORMONADA 2.0
 Sara Cardona
@@ -437,64 +420,7 @@ ESTRENO
 desde 12 €
 VER FECHAS
 →
-HUMOR
-AQUÍ SE HABLA PAJA
-Stand up comedy
-ESTRENO
-desde 10 €
-VER FECHAS
-→
-HUMOR
-CERO DRAMAS
-Paloma Jiménez
-ESTRENO
-desde 10 €
-VER FECHAS
-→
-HUMOR
-PAREJAS
-Carlos Soto, Pilar Manzanares, Ester Marfil, Paula Fernández, Ana García, Mª Ángeles Lucas, Laura Albor, Ana Elena, Rosa Millet, Luis Belda, Mª Ángeles Núñez
-★ 5,0
-desde 10 €
-VER FECHAS
-→
-HUMOR
-QUE TE PARTA UN RAYO
-Marta Martín Ismael Vicente Silvia Ros Carlos Herrera
-ESTRENO
-desde 10 €
-VER FECHAS
-→
-CATAS Y EXPERIENCIAS
-QUESOS VS VINOS
-Alberto Javier Santos
-ESTRENO
-desde 10 €
-VER FECHAS
-→
-HUMOR
-SLASHER. THE EXPERIENCE
-Soraya Santos, Sandra Mell, Fran Expósito, Javier Valverde, Chema Higuera.
-★ 5,0
-desde 10 €
-VER FECHAS
-→
-HUMOR
-SOY UNA PERSONA HORRIBLE
-Sara González
-★ 4,7
-desde 10 €
-VER FECHAS
-→
-HUMOR
-TÍA, NADIE ES PERFECTA
-Almudena Alcocer, Maria Francés, Julia Olcina, Yaiza de la Torre y Alejandra Lozano
-ESTRENO
-desde 10 €
-VER FECHAS
-→
 PARA DESCUBRIR
-VER LOS 8 →
 
 Impro, danza, drama, cortos y otras propuestas para descubrir algo diferente.
 
@@ -540,27 +466,6 @@ ESTRENO
 desde 14 €
 VER FECHAS
 →
-DRAMA
-EL GÉ
-Avelino Piedad
-★ 4,6
-desde 10 €
-VER FECHAS
-→
-CATAS Y EXPERIENCIAS
-QUESOS VS VINOS
-Alberto Javier Santos
-ESTRENO
-desde 10 €
-VER FECHAS
-→
-DANZA
-REFORMA - I RESIDENCIA DE CREACIÓN LEDJ
-Maite Felipe y Martín Barriuso Producción musical: Pablo González Toledo
-★ 5,0
-desde 10 €
-VER FECHAS
-→
 ALGO BREVE
 
 Microteatro, a un palmo de ti.
@@ -575,7 +480,7 @@ VER FECHAS
 →
 Por plan
 Todos
-54
+45
 AYUDA
 PREGUNTAS FRECUENTES
 ¿Por qué cobráis gastos de gestión?
@@ -703,7 +608,7 @@ HTML_HEAD:
 	<link rel="stylesheet" href="/css/style.css?25082029">
 	<link rel="stylesheet" href="/css/font-awesome.css">
 
-	<script type="text/javascript" async="" charset="utf-8" src="https://www.gstatic.com/recaptcha/releases/iIMlVqyIGPIhVKfa-y7tyNNN/recaptcha__es.js" crossorigin="anonymous" integrity="sha384-tkQxC6GH2a5vLbT3irqCsUquU8vNnUPOwsnMA/irh+Jg0Fs8zug9YNhsl2mysvMB"></script><script type="text/javascript" async="" src="https://www.googletagmanager.com/gtag/js?id=G-K16Q7JZ75Q&amp;cx=c&amp;gtm=4e6c81h1"></script><script type="text/javascript" async="" src="https://cdn.cookie-script.com/s/1f7f392095044d6a7d04b33d813094f7.js"></script><script async="" src="https://www.googletagmanager.com/gtm.js?id=GTM-KC33CRBV"></script><script>var pathSeccion= "/cartelera/";var root_path="/";var isLogged= 0;</script>
+	<script type="text/javascript" async="" charset="utf-8" src="https://www.gstatic.com/recaptcha/releases/iIMlVqyIGPIhVKfa-y7tyNNN/recaptcha__es.js" crossorigin="anonymous" integrity="sha384-tkQxC6GH2a5vLbT3irqCsUquU8vNnUPOwsnMA/irh+Jg0Fs8zug9YNhsl2mysvMB"></script><script type="text/javascript" async="" src="https://www.googletagmanager.com/gtag/js?id=G-K16Q7JZ75Q&amp;cx=c&amp;gtm=4e6c81"></script><script type="text/javascript" async="" src="https://cdn.cookie-script.com/s/1f7f392095044d6a7d04b33d813094f7.js"></script><script async="" src="https://www.googletagmanager.com/gtm.js?id=GTM-KC33CRBV"></script><script>var pathSeccion= "/cartelera/";var root_path="/";var isLogged= 0;</script>
 	<script src="/js/modernizr.js"></script>
 	<script defer="" src="/js/jquery-3.6.1.min.js"></script>
 				<script defer="" src="//ajax.googleapis.com/ajax/libs/jqueryui/1.11.2/jquery-ui.min.js"></script>
@@ -799,4 +704,4 @@ HTML_HEAD:
                                                     <span>Bono Familiar</span>
                                                 </a>
                                             </li>
-                           
+                             
