@@ -13,7 +13,7 @@ from bs4 import BeautifulSoup
 from playwright.sync_api import sync_playwright
 
 DINATICKET_EVENTS = {
-    "Disfruta": ["https://www.dinaticket.com/es/provider/20864/event/4947155"],
+    "Disfruta": ["https://www.dinaticket.com/es/provider/20738/event/4957710"],
     "Escondi2": ["https://www.dinaticket.com/es/provider/20864/event/4943466"],
 }
 
