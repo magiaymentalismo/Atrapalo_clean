@@ -119,7 +119,7 @@ VER LOS 13 →
 Magia, mentalismo e hipnosis que te dejan sin palabras.
 
 MENTALISMO
-MAÑANA · 20:00
+HOY · 20:00
 SAL DE MI MENTE
 Fito Crawford
 ★ 4,9
@@ -127,7 +127,7 @@ desde 12 €
 VER FECHAS
 →
 MAGIA
-MAÑANA · 21:30
+HOY · 21:30
 -40%
 MILAGROS Y OTRAS MENTIRAS
 Mago Nicols
@@ -136,7 +136,7 @@ desde 12 €
 VER FECHAS
 →
 MENTALISMO
-VIE 11 · 20:00
+MAÑANA · 20:00
 MENTIROSO MAGIA MENTAL
 Carlos Devanti
 ★ 4,9
@@ -144,7 +144,7 @@ desde 14 €
 VER FECHAS
 →
 MENTALISMO
-VIE 11 · 22:30
+MAÑANA · 22:30
 -10%
 HACKEANDO MENTES
 Antonio Martínez Salinas
@@ -153,7 +153,7 @@ desde 12 €
 VER FECHAS
 →
 MENTALISMO
-VIE 11 · 23:00
+MAÑANA · 23:00
 -10%
 DESTINOS
 Adrian Gonzalo
@@ -333,7 +333,7 @@ VER LOS 21 →
 Las mejores propuestas de humor.
 
 HUMOR
-MAÑANA · 19:30
+HOY · 19:30
 CUENTOS DEL FIN DEL MUNDO
 Alejandra Arias, Teresa Ponce de León, Jaime Páramo y Miguel Carbajo.
 ★ 5,0
@@ -341,7 +341,7 @@ desde 15 €
 VER FECHAS
 →
 HUMOR
-VIE 11 · 19:00
+MAÑANA · 19:00
 TODXS NOS VAMOS A MORIR
 Noelia Marló
 ★ 5,0
@@ -349,7 +349,7 @@ desde 15 €
 VER FECHAS
 →
 HUMOR
-VIE 11 · 21:00
+MAÑANA · 21:00
 -10%
 CORAZÓN EN REBAJAS
 Laura Alcocer
@@ -358,7 +358,7 @@ desde 12 €
 VER FECHAS
 →
 HUMOR
-VIE 11 · 21:30
+MAÑANA · 21:30
 HUEVOS ROTOS
 Samuel Buitrago y Adrián Portolés
 ★ 5,0
@@ -499,7 +499,7 @@ VER LOS 8 →
 Impro, danza, drama, cortos y otras propuestas para descubrir algo diferente.
 
 IMPRO
-MAÑANA · 21:15
+HOY · 21:15
 -20%
 IMPROCAFÉ SHOW
 Teban Arroyo, Fran Cano, Noel León, Jorge López, Javi Palomino, Isa Aulló, Noneh Herrero, María Márquez, Pablo Acevedo
@@ -703,7 +703,7 @@ HTML_HEAD:
 	<link rel="stylesheet" href="/css/style.css?25082029">
 	<link rel="stylesheet" href="/css/font-awesome.css">
 
-	<script type="text/javascript" async="" charset="utf-8" src="https://www.gstatic.com/recaptcha/releases/DqDoLJqJmjhqr0vRwNZ2MCHA/recaptcha__es.js" crossorigin="anonymous" integrity="sha384-i/pzQd9yXaF4YJKjgwZnirzbnHFJVcV7xWx5ZG/4PsUh39iq1QuGX0/kQYjMub19"></script><script type="text/javascript" async="" src="https://www.googletagmanager.com/gtag/js?id=G-K16Q7JZ75Q&amp;cx=c&amp;gtm=4e6c80"></script><script type="text/javascript" async="" src="https://cdn.cookie-script.com/s/1f7f392095044d6a7d04b33d813094f7.js"></script><script async="" src="https://www.googletagmanager.com/gtm.js?id=GTM-KC33CRBV"></script><script>var pathSeccion= "/cartelera/";var root_path="/";var isLogged= 0;</script>
+	<script type="text/javascript" async="" charset="utf-8" src="https://www.gstatic.com/recaptcha/releases/iIMlVqyIGPIhVKfa-y7tyNNN/recaptcha__es.js" crossorigin="anonymous" integrity="sha384-tkQxC6GH2a5vLbT3irqCsUquU8vNnUPOwsnMA/irh+Jg0Fs8zug9YNhsl2mysvMB"></script><script type="text/javascript" async="" src="https://www.googletagmanager.com/gtag/js?id=G-K16Q7JZ75Q&amp;cx=c&amp;gtm=4e6c81"></script><script type="text/javascript" async="" src="https://cdn.cookie-script.com/s/1f7f392095044d6a7d04b33d813094f7.js"></script><script async="" src="https://www.googletagmanager.com/gtm.js?id=GTM-KC33CRBV"></script><script>var pathSeccion= "/cartelera/";var root_path="/";var isLogged= 0;</script>
 	<script src="/js/modernizr.js"></script>
 	<script defer="" src="/js/jquery-3.6.1.min.js"></script>
 				<script defer="" src="//ajax.googleapis.com/ajax/libs/jqueryui/1.11.2/jquery-ui.min.js"></script>
@@ -787,7 +787,7 @@ HTML_HEAD:
                                     <span>Bonos</span>&nbsp;
                                     <i class="fa fa-angle-down" aria-hidden="true"></i>
                                 </button>
-                                <div id="dropdown-9" class="dropdown2 dropdown  fondonaranja">
+                                <div id="dropdown-9" class="dropdown2 dropdown  fondoverde">
                                     <ul role="menu">
                                                                                                                                 <li role="menuitem">
                                                 <a class="dropdown-link" href="/bono-adultos/" target="_self">
@@ -799,4 +799,4 @@ HTML_HEAD:
                                                     <span>Bono Familiar</span>
                                                 </a>
                                             </li>
-                           
+                             
