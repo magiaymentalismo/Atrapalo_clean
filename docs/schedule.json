@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T16:10:21.421878+01:00",
+  "generated_at": "2026-12-26T20:38:30.439730+01:00",
   "eventos": {
     "Disfruta": {
       "table": {
@@ -165,18 +165,7 @@
           "BuyUrl",
           "Source"
         ],
-        "rows": [
-          [
-            "26 Dec 2026",
-            "17:00",
-            36,
-            "2026-12-26",
-            40,
-            4,
-            null,
-            "dinaticket"
-          ]
-        ]
+        "rows": []
       },
       "proximas": {
         "table": {
@@ -190,18 +179,7 @@
             "BuyUrl",
             "Source"
           ],
-          "rows": [
-            [
-              "26 Dec 2026",
-              "17:00",
-              36,
-              "2026-12-26",
-              40,
-              4,
-              null,
-              "dinaticket"
-            ]
-          ]
+          "rows": []
         }
       }
     },
