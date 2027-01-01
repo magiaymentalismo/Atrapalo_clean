@@ -17,9 +17,9 @@ Si usas una VPN o un proxy, desactívalo.
 Prueba con otra conexión, por ejemplo con datos móviles.
 Espera unos minutos y vuelve a intentarlo, sin recargar la página muchas veces.
 Referencia (Ray ID):
-a72e97e16ce02d21
+a7317fe039cfb1c2
 Tu IP:
-172.172.198.236
+3.42.157.195
 Avísanos de un error
 
 HTML_HEAD:
